@@ -8,4 +8,4 @@ Related:
 - [Pull request for spec](https://github.com/bids-standard/bids-specification/pull/1128#)
 - [Martin's spec repo](https://github.com/mszinte/bids-specification)
 
-Rendered spec: https://bids-specification--1128.org.readthedocs.build/en/1128/modality-specific-files/physiological-and-other-continuous-recordings.html#discontinuous-data
+Rendered spec: https://bids-specification--1128.org.readthedocs.build/en/1128/modality-specific-files/physiological-recordings.html#physiology-events
